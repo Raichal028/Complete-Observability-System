@@ -1,7 +1,7 @@
 Complete Observability System for Python Application Using Prometheus, Grafana, Loki, Jaeger & Docker Compose
 Project Overview
 
-This project implements a complete observability solution for a containerized Python Flask application by integrating monitoring, logging, and distributed tracing tools. The system provides real-time insights into application performance, helps identify issues quickly, and improves operational visibility.
+This project implements a complete observability solution for a containerized Python Flask application by integrating monitoring, logging, and distributed tracing tools. The system provides real-time insights into application performance, helps identify issues quickly, and improves operational visibility..
 
 Technologies Used
 Python Flask – Web application development
